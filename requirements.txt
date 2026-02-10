@@ -1,0 +1,21 @@
+google-genai
+python-dotenv
+pydantic
+pillow
+requests
+serpapi
+google-cloud-vision
+# Core dependencies
+
+# Web framework
+flask
+flask-cors
+
+# AI metadata extraction
+sd-parsers>=0.6.0
+
+google-search-results
+google-cloud-aiplatform
+
+# Testing
+pytest
